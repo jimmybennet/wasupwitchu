@@ -550,7 +550,7 @@ el('next').onclick=()=>{
  payPosition=window.scrollY;
  el('sumValue').textContent='$ '+Number(amount.value).toLocaleString('en-NZ',{minimumFractionDigits:2,maximumFractionDigits:2});
  el('fromStage').textContent=account;
- el('fromSample').textContent='Main Account'+(1+balances.findIndex(([n])=>n===account));
+ el('fromSample').textContent='06-0603-6583263-00'+(+balances.findIndex(([n])=>n===account));
  el('toStage').textContent=payee;
  el('toSample').textContent=selectedNumber;
  el('stageRef').hidden=!reference;
