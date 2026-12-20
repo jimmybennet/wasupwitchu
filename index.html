@@ -10,7 +10,20 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="./apple-touch-icon.png">
 <title>Astronaughts Not Zingers</title>
+
 <style>
+
+ #practiceEnd hr {
+    border: none;
+    border-top: 1px solid #383838;
+    margin: 24px 0;
+}
+
+#practiceEnd .transactionNote {
+    color: #A5A5AD;
+    font-size: 14px;
+    line-height: 1.4;
+}
 
 html, body {
     margin: 0;
@@ -315,6 +328,16 @@ html.picking,html.picking body{overflow:hidden;overscroll-behavior:none}
     <div class="orbitMark">
         <img src="photo.png" style="width: 80px; height: auto;" alt="Footer image">
     </div>
+    <hr>
+
+<strong>Game transaction date:</strong>
+<p id="transactionDate"></p>
+
+<hr>
+
+<p class="transactionNote">
+    Simulated in-game transfer. No real money transferred.
+</p>
 </footer>
 </article></dialog>
 <section id="stages" hidden aria-labelledby="stageTitle">
