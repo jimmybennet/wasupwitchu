@@ -298,9 +298,9 @@ html.picking,html.picking body{overflow:hidden;overscroll-behavior:none}
 </header>
 <div class="noticeGame"><svg viewBox="0 0 40 44"><path d="M2 28l10 10L37 5" stroke="currentColor" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Transfer successful</strong></div>
 <div class="gameDetails">
-<strong id="gameSum"></strong>
+<strong id="gameSum">$</strong>
 <dl><dt>From:</dt><dd id="gameFrom"></dd><dd id="shipId"></dd><dt>To:</dt><dd id="gameTo"></dd><dd id="crewId"></dd></dl>
-<p id="gameNote">Saved to game activity for this session. No real money moved.</p>
+<p id="gameNote".</p>
 </div>
 <footer>
     <span id="gameDate"></span>
@@ -397,7 +397,7 @@ for(const [name,balance] of balances){
  row.className='accountOption';
  row.innerHTML='<span><strong></strong><small></small></span>';
  row.querySelector('strong').textContent=name;
- row.querySelector('small').textContent='$ '+balance+' Available';
+ row.querySelector('small').textContent='$'+balance+' Available';
  row.onclick=()=>{
   if(closing)return;
   selectAccount(name);
@@ -560,7 +560,7 @@ el('next').onclick=()=>{
  validate();
  if(el('next').disabled||!stages.hidden)return;
  payPosition=window.scrollY;
- el('sumValue').textContent='$ '+Number(amount.value).toLocaleString('en-NZ',{minimumFractionDigits:2,maximumFractionDigits:2});
+ el('sumValue').textContent='$'+Number(amount.value).toLocaleString('en-NZ',{minimumFractionDigits:2,maximumFractionDigits:2});
  el('fromStage').textContent=account;
  el('fromSample').textContent='06-0603-6583263-00'+(+balances.findIndex(([n])=>n===account));
  el('toStage').textContent=payee;
@@ -588,7 +588,7 @@ el('gameLog').onclick=()=>{
 function recordGame(){
  const credits=Number(amount.value).toLocaleString('en-NZ',{minimumFractionDigits:2,maximumFractionDigits:2})+'';
  const date=el('prettyDate').textContent;
- el('gameSum').textContent=credits;
+el('gameSum').textContent = '$' + credits;
  el('gameFrom').textContent=account;
  el('gameTo').textContent=payee;
  el('shipId').textContent=el('fromSample').textContent;
@@ -633,7 +633,7 @@ tabs.forEach((tab,i)=>tab.onclick=()=>switchTab(i));
 function addCard(name,value){
  const card=document.createElement('button');
  card.className='card';
- const display='$ '+value;
+ const display='$'+value;
  card.innerHTML='<span><strong></strong><b></b><small></small></span>';
  card.querySelector('strong').textContent=name;
  card.querySelector('b').textContent=display;
