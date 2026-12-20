@@ -403,7 +403,7 @@ el('fold').onclick=()=>hideAccounts();
 let dragStart;
 el('fold').addEventListener('touchstart',e=>dragStart=e.touches[0].clientY,{passive:true});
 el('fold').addEventListener('touchend',e=>{if(e.changedTouches[0].clientY-dragStart>35)hideAccounts()},{passive:true});
-const sampleId=i=>''+String(10000+i*17);
+const sampleId=i=>''+"06-0603-" + String(Math.floor(Math.random() * 10000000)).padStart(7, "0") + "-00";
 const people=['Aiden Cole','Alex Taylor','Amelia Nash','Aria Brooks','Ashton Reed','Ava Miller','Bayview Bikes','Ben Walker','Casey Bell','Isla Hart','Jamie Rivers','Mia Stone','Sam Lee','Sample Power','Will Park'].map((name,i)=>({name,number:sampleId(i+1)}));
 let serial=people.length, draftNumber='', caller, scrollPosition=0;
 function renderPeople(){
